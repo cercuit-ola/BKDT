@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/modernist-6fc9c9ee-370a-42c5-a632-2d9c89143fe4/styles.css">
+<script src="_ds/modernist-6fc9c9ee-370a-42c5-a632-2d9c89143fe4/_ds_bundle.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#14130f;font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#0f6b43;text-decoration:none}a:hover{color:#0a4a2e}
+@keyframes bkdt-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes bkdt-spin{to{transform:rotate(360deg)}}
+@keyframes bkdt-float{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-10px) rotate(-3deg)}}
+</style>
+</helmet>
+<div style="background:#fff;min-height:100vh;overflow-x:hidden">
+
+<header style="position:sticky;top:0;z-index:20;background:#fff;border-bottom:2px solid #14130f">
+  <div style="max-width:1360px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+    <a href="#top" style="display:flex;align-items:center;gap:12px;color:#14130f">
+      <span style="width:40px;height:40px;background:#ffd12e;border:2px solid #14130f;display:grid;place-items:center;font-weight:900;font-size:11px;letter-spacing:-0.02em">BKDT</span>
+      <span style="font-weight:900;font-size:18px;letter-spacing:-0.02em;text-transform:uppercase;font-stretch:115%">Black Kids Do Travel</span>
+    </a>
+    <nav style="display:flex;gap:28px;flex-wrap:wrap;font-weight:600;font-size:15px">
+      <a href="#scenic" style="color:#14130f" style-hover="color:#0f6b43">Scenic route</a>
+      <a href="#guides" style="color:#14130f" style-hover="color:#0f6b43">Travel guides</a>
+      <a href="#community" style="color:#14130f" style-hover="color:#0f6b43">Community</a>
+      <a href="#postcards" style="color:#14130f" style-hover="color:#0f6b43">Postcards</a>
+    </nav>
+    <a href="https://www.facebook.com/groups/blackkidsdotravel" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;background:#0f6b43;color:#fff;padding:12px 18px;font-weight:700;font-size:15px;border:2px solid #0f6b43" style-hover="background:#0a4a2e;color:#fff">Meet the community <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+
+<section id="top" data-screen-label="01 Hero" style="border-bottom:2px solid #14130f">
+  <div style="max-width:1360px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr))">
+    <div style="padding:64px 32px 48px;display:flex;flex-direction:column;justify-content:space-between;gap:48px;border-right:2px solid #14130f">
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <span style="background:#ffd12e;padding:6px 10px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:0.06em">The world is our classroom</span>
+        <span style="border:2px solid #0f6b43;color:#0f6b43;padding:4px 10px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:0.06em">More wonder. More together.</span>
+      </div>
+      <h1 style="margin:0;font-weight:900;font-stretch:118%;font-size:clamp(52px,7.6vw,120px);line-height:0.88;letter-spacing:-0.045em;text-transform:uppercase;text-wrap:balance">Take<br>your family<br><span style="color:#0f6b43">a long</span> <span style="background:#ffd12e;padding:0 0.08em">way.</span></h1>
+      <p style="margin:0;font-size:20px;line-height:1.5;max-width:40ch;text-wrap:pretty">Real stories, new cultures, and a world where Black kids belong.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a href="https://www.facebook.com/groups/blackkidsdotravel" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;gap:40px;min-width:260px;background:#14130f;color:#fff;padding:16px 20px;font-weight:700;font-size:16px" style-hover="background:#0f6b43;color:#fff">Join our community <span aria-hidden="true">→</span></a>
+        <a href="https://www.facebook.com/groups/blackkidsdotravel" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;gap:40px;min-width:220px;border:2px solid #14130f;color:#14130f;padding:14px 20px;font-weight:700;font-size:16px" style-hover="background:#ffd12e;color:#14130f">Meet the community <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div style="position:relative;min-height:620px;background:#ffd12e">
+      <div style="position:absolute;left:24px;right:24px;top:50%;aspect-ratio:4/3;transform:translateY(-50%);border:2px solid #14130f;background:#fff;overflow:hidden">
+        <img src="uploads/pasted-1796506458937-0.png" alt="Four children in colorful Black Kids Do Travel shirts raising their hands together" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block">
+      </div>
+      <sc-if value="{{ showStickers }}" hint-placeholder-val="{{ true }}">
+        <div style="position:absolute;left:-44px;bottom:72px;z-index:3;pointer-events:none">{{ stamp }}</div>
+        <div style="position:absolute;right:8px;top:8px;z-index:3;pointer-events:none">{{ ticket }}</div>
+      </sc-if>
+    </div>
+  </div>
+</section>
+
+<section aria-label="Values" style="background:#0f6b43;color:#ffd12e;border-bottom:2px solid #14130f;overflow:hidden">{{ marquee }}</section>
+
+<section id="scenic" data-screen-label="02 Scenic route" style="border-bottom:2px solid #14130f">
+  <div style="max-width:1360px;margin:0 auto">
+    <div style="padding:72px 32px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px;align-items:end">
+      <div>
+        <div style="font-weight:700;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#0f6b43;margin-bottom:16px">01 — Take the scenic route</div>
+        <h2 style="margin:0;font-weight:900;font-stretch:115%;font-size:clamp(40px,5vw,72px);line-height:0.92;letter-spacing:-0.035em;text-transform:uppercase">Less ordinary.<br>More out there.</h2>
+      </div>
+      <p style="margin:0;font-size:18px;line-height:1.55;max-width:46ch;text-wrap:pretty">Beach days. Big discoveries. Those “remember when?” moments. There’s more than one way to see the world together.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));border-top:2px solid #14130f">
+      <sc-for list="{{ scenic }}" as="d" hint-placeholder-count="2">
+        <a href="#guides" style="display:flex;flex-direction:column;color:#14130f;border-right:2px solid #14130f;border-bottom:2px solid #14130f;margin-right:-2px;margin-bottom:-2px;background:#fff" style-hover="background:#fff8d6;color:#14130f">
+          <div style="aspect-ratio:4/3;position:relative;margin:16px 16px 0;border:2px solid #14130f;border-radius:28px;overflow:hidden">
+            <img src="{{ d.img }}" alt="{{ d.alt }}" style="width:100%;height:100%;object-fit:cover;object-position:{{ d.pos }};display:block">
+            <span style="position:absolute;top:14px;left:14px;background:#ffd12e;color:#14130f;padding:5px 11px;border-radius:999px;font-weight:800;font-size:12px;letter-spacing:0.06em;text-transform:uppercase">{{ d.tag }}</span>
+          </div>
+          <div style="padding:24px 24px 28px;display:flex;flex-direction:column;gap:10px">
+            <span style="font-weight:700;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#0f6b43">{{ d.kicker }}</span>
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
+              <span style="font-weight:900;font-size:clamp(26px,2.6vw,36px);line-height:1;letter-spacing:-0.02em;text-transform:uppercase;font-stretch:110%">{{ d.title }}<br>{{ d.title2 }}</span>
+              <span style="font-weight:800;color:#0f6b43;font-size:22px">↗</span>
+            </div>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="guides" data-screen-label="03 Field notes" style="background:#ffd12e;border-bottom:2px solid #14130f">
+  <div style="max-width:1360px;margin:0 auto">
+    <div style="padding:72px 32px 40px;display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:end">
+      <div>
+        <div style="font-weight:700;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#0a4a2e;margin-bottom:16px">02 — The family field notes</div>
+        <h2 style="margin:0;font-weight:900;font-stretch:115%;font-size:clamp(40px,5vw,72px);line-height:0.92;letter-spacing:-0.035em;text-transform:uppercase">Your next chapter<br>starts here.</h2>
+      </div>
+      <a href="#" style="display:flex;align-items:center;justify-content:space-between;gap:40px;min-width:240px;background:#14130f;color:#fff;padding:16px 20px;font-weight:700;font-size:16px" style-hover="background:#0f6b43;color:#fff">View all travel guides <span aria-hidden="true">→</span></a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));border-top:2px solid #14130f">
+      <sc-for list="{{ guides }}" as="g" hint-placeholder-count="2">
+        <article style="display:flex;flex-direction:column;border-right:2px solid #14130f;margin-right:-2px;border-bottom:2px solid #14130f;margin-bottom:-2px">
+          <div style="aspect-ratio:16/10;margin:16px 16px 0;border:2px solid #14130f;border-radius:28px;overflow:hidden">
+            <img src="{{ g.img }}" alt="{{ g.alt }}" style="width:100%;height:100%;object-fit:cover;object-position:{{ g.pos }};display:block">
+          </div>
+          <div style="padding:32px;display:flex;flex-direction:column;gap:16px;flex:1">
+            <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+              <span style="background:#0f6b43;color:#fff;padding:5px 10px;font-weight:800;font-size:12px;letter-spacing:0.06em">{{ g.kicker }}</span>
+              <span style="font-weight:700;font-size:12px;letter-spacing:0.08em;color:#0a4a2e">{{ g.place }}</span>
+            </div>
+            <h3 style="margin:0;font-weight:900;font-size:clamp(26px,2.6vw,36px);line-height:1;letter-spacing:-0.02em;text-transform:uppercase;font-stretch:110%">{{ g.title }}<br>{{ g.title2 }}</h3>
+            <p style="margin:0;font-size:17px;line-height:1.55;max-width:44ch;flex:1">{{ g.body }}</p>
+            <a href="#" style="align-self:flex-start;display:flex;align-items:center;justify-content:space-between;gap:32px;min-width:200px;border:2px solid #14130f;color:#14130f;padding:12px 16px;font-weight:700;font-size:15px" style-hover="background:#14130f;color:#ffd12e">Read the guide <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+    <p style="margin:0;padding:20px 32px;font-size:14px;color:#0a4a2e">Community photographs celebrate our families’ adventures; see each guide for destination details.</p>
+  </div>
+</section>
+
+<section id="community" data-screen-label="04 Community" style="border-bottom:2px solid #14130f">
+  <div style="max-width:1360px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr))">
+    <div style="position:relative;min-height:560px;border-right:2px solid #14130f;overflow:hidden;background:#ffd12e"><div style="position:absolute;inset:24px;border:2px solid #14130f;border-radius:32px;overflow:hidden">
+      <img src="uploads/pasted-1796506535662-0.png" alt="Travel group wearing colorful yukata while visiting a Japanese temple" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block"></div>
+      <div style="position:absolute;left:48px;bottom:48px;background:#ffd12e;border:2px solid #14130f;border-radius:20px;padding:14px 18px;font-weight:900;font-stretch:118%;font-size:clamp(28px,3vw,44px);line-height:0.9;letter-spacing:-0.03em">WE BELONG<br>EVERYWHERE.</div>
+    </div>
+    <div style="padding:72px 32px;display:flex;flex-direction:column;justify-content:center;gap:28px">
+      <div style="font-weight:700;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#0f6b43">03 — Good company. Great adventures.</div>
+      <h2 style="margin:0;font-weight:900;font-stretch:115%;font-size:clamp(40px,5vw,72px);line-height:0.92;letter-spacing:-0.035em;text-transform:uppercase">The best part?<br><span style="color:#0f6b43">Your people.</span></h2>
+      <p style="margin:0;font-size:18px;line-height:1.55;max-width:44ch;text-wrap:pretty">Find families who get it. Swap travel stories, ask the packing questions, and share the small wins that make a big adventure possible.</p>
+      <p style="margin:0;font-size:18px;line-height:1.55;max-width:44ch;font-weight:700;text-wrap:pretty">Black Kids Do Travel is a community for discovering more of the world, together.</p>
+      <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-start;border-top:2px solid #14130f;padding-top:24px">
+        <a href="https://www.facebook.com/groups/blackkidsdotravel" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;gap:40px;min-width:280px;background:#0f6b43;color:#fff;padding:16px 20px;font-weight:700;font-size:16px" style-hover="background:#0a4a2e;color:#fff">Join our Facebook community <span aria-hidden="true">→</span></a>
+        <span style="font-size:14px;color:#3d3a35">Connect with us on Facebook. Group rules apply.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="postcards" data-screen-label="05 Postcards" style="border-bottom:2px solid #14130f">
+  <div style="max-width:1360px;margin:0 auto">
+    <div style="padding:72px 32px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px;align-items:end">
+      <div>
+        <div style="font-weight:700;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#0f6b43;margin-bottom:16px">04 — Postcards from our people</div>
+        <h2 style="margin:0;font-weight:900;font-stretch:115%;font-size:clamp(40px,5vw,72px);line-height:0.92;letter-spacing:-0.035em;text-transform:uppercase">Wonder looks<br>good on us.</h2>
+      </div>
+      <p style="margin:0;font-size:18px;line-height:1.55;max-width:40ch">Real families. Real adventures.<br>A few moments worth keeping.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));border-top:2px solid #14130f">
+      <sc-for list="{{ postcards }}" as="p" hint-placeholder-count="3">
+        <figure style="margin:0;display:flex;flex-direction:column;border-right:2px solid #14130f;margin-right:-2px;border-bottom:2px solid #14130f;margin-bottom:-2px">
+          <div style="aspect-ratio:4/5;margin:16px 16px 0;border:2px solid #14130f;border-radius:28px;overflow:hidden">
+            <img src="{{ p.img }}" alt="{{ p.alt }}" style="width:100%;height:100%;object-fit:cover;object-position:{{ p.pos }};display:block">
+          </div>
+          <figcaption style="padding:20px 24px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:900;font-size:24px;letter-spacing:-0.02em;text-transform:uppercase;font-stretch:110%">{{ p.cap }}<span style="color:#0f6b43">✳</span></figcaption>
+        </figure>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="join" data-screen-label="06 Close" style="background:#0f6b43;color:#fff;border-bottom:2px solid #14130f">
+  <div style="max-width:1360px;margin:0 auto;padding:96px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:48px;align-items:end">
+    <div>
+      <div style="font-weight:700;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#ffd12e;margin-bottom:20px">The world is waiting</div>
+      <h2 style="margin:0;font-weight:900;font-stretch:118%;font-size:clamp(48px,7vw,112px);line-height:0.86;letter-spacing:-0.045em;text-transform:uppercase;color:#ffd12e">Go make a<br>“remember<br>when.”</h2>
+    </div>
+    <a href="#guides" style="justify-self:start;display:flex;align-items:center;justify-content:space-between;gap:40px;min-width:280px;background:#ffd12e;color:#14130f;padding:18px 22px;font-weight:800;font-size:17px" style-hover="background:#ffe066;color:#14130f">Find your next adventure <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<footer data-screen-label="07 Footer" style="background:#14130f;color:#fff">
+  <div style="max-width:1360px;margin:0 auto;padding:72px 32px 0">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:40px;padding-bottom:56px;border-bottom:2px solid #ffd12e">
+      <div style="display:flex;flex-direction:column;gap:20px;grid-column:span 2;min-width:0">
+        <span style="display:flex;align-items:center;gap:12px">
+          <span style="width:48px;height:48px;background:#ffd12e;color:#14130f;display:grid;place-items:center;font-weight:900;font-size:13px">BKDT</span>
+          <span style="font-weight:900;font-size:18px;text-transform:uppercase;font-stretch:115%;letter-spacing:-0.01em">Black Kids Do Travel</span>
+        </span>
+        <p style="margin:0;font-size:22px;line-height:1.35;font-weight:700;max-width:26ch;color:#ffd12e">More discovery. More connection.<br>More of the world, together.</p>
+        <a href="https://www.facebook.com/groups/blackkidsdotravel" target="_blank" rel="noopener" style="align-self:flex-start;display:flex;align-items:center;justify-content:space-between;gap:40px;min-width:260px;background:#0f6b43;color:#fff;padding:16px 20px;font-weight:700;font-size:16px" style-hover="background:#ffd12e;color:#14130f">Join our community <span aria-hidden="true">→</span></a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span style="font-weight:700;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#ffd12e">Explore</span>
+        <a href="#scenic" style="color:#fff;font-weight:600" style-hover="color:#ffd12e">Scenic route</a>
+        <a href="#guides" style="color:#fff;font-weight:600" style-hover="color:#ffd12e">Travel guides</a>
+        <a href="#postcards" style="color:#fff;font-weight:600" style-hover="color:#ffd12e">Postcards</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span style="font-weight:700;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#ffd12e">Connect</span>
+        <a href="https://www.facebook.com/groups/blackkidsdotravel" target="_blank" rel="noopener" style="color:#fff;font-weight:600" style-hover="color:#ffd12e">Facebook community</a>
+        <a href="https://blackkidsdotravel.com/" target="_blank" rel="noopener" style="color:#fff;font-weight:600" style-hover="color:#ffd12e">Visit BKDT</a>
+      </div>
+    </div>
+    <div style="padding-top:24px">
+      <div style="font-weight:900;font-stretch:125%;font-size:clamp(48px,11vw,200px);line-height:0.95;letter-spacing:-0.06em;text-transform:uppercase;white-space:nowrap;color:#fff">Do <span style="color:#ffd12e">travel.</span></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 0 32px;font-size:14px;color:#c9c6bf">
+      <span>© 2026 Black Kids Do Travel</span>
+      <span style="display:flex;gap:10px;align-items:center;color:#ffd12e;font-weight:700;letter-spacing:0.08em">FAMILY FIRST ✳ CULTURE ALWAYS ✳ CURIOSITY EVERYWHERE</span>
+    </div>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showStickers&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Wonderland&quot;},&quot;marqueeSpeed&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:40,&quot;min&quot;:10,&quot;max&quot;:90,&quot;step&quot;:5,&quot;unit&quot;:&quot;s&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Wonderland&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const h = React.createElement;
+    const speed = this.props.marqueeSpeed ?? 40;
+    const words = ['FAMILY FIRST', 'CULTURE ALWAYS', 'CURIOSITY EVERYWHERE'];
+    const row = (k) => h('div', { key: k, style: { display: 'flex', flexShrink: 0 } },
+      [...words, ...words].map((p, i) => h('span', { key: i, style: { display: 'flex', alignItems: 'center', gap: 28, paddingRight: 28, fontWeight: 900, fontSize: 'clamp(28px,3.4vw,48px)', letterSpacing: '-0.02em', fontStretch: '115%', whiteSpace: 'nowrap' } },
+        p, h('span', { style: { color: '#fff' } }, '✳'))));
+    const marquee = h('div', { style: { display: 'flex', width: 'max-content', padding: '22px 0', animation: `bkdt-marquee ${speed}s linear infinite` } }, row('a'), row('b'));
+    const ring = 'FAMILY FIRST ✳ CULTURE ALWAYS ✳ CURIOSITY EVERYWHERE ✳ ';
+    const stamp = h('div', { style: { width: 150, height: 150, borderRadius: '50%', background: '#0f6b43', border: '2px solid #14130f', display: 'grid', placeItems: 'center', position: 'relative' } },
+      h('svg', { viewBox: '0 0 150 150', width: 150, height: 150, style: { position: 'absolute', inset: 0, animation: 'bkdt-spin 18s linear infinite' } },
+        h('defs', null, h('path', { id: 'bkdt-c', d: 'M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0' })),
+        h('text', { fill: '#ffd12e', fontSize: 10.4, fontWeight: 800, letterSpacing: 1.1, fontFamily: 'Archivo' }, h('textPath', { href: '#bkdt-c' }, ring))),
+      h('span', { style: { fontSize: 34, color: '#ffd12e', fontWeight: 900 } }, '✳'));
+    const ticket = h('div', { style: { background: '#fff', border: '2px solid #14130f', padding: '12px 16px', animation: 'bkdt-float 5s ease-in-out infinite', boxShadow: '6px 6px 0 #14130f' } },
+      h('div', { style: { fontSize: 22, fontWeight: 900, letterSpacing: '-0.02em', fontStretch: '115%', lineHeight: '26px', whiteSpace: 'nowrap', display: 'flex', flexDirection: 'column' } }, h('span', null, 'THE WORLD IS'), h('span', null, 'OUR CLASSROOM')),
+      h('div', { style: { fontSize: 12, fontWeight: 600, color: '#0f6b43', marginTop: 8, whiteSpace: 'nowrap' } }, 'More wonder. More together.'));
+    return {
+      showStickers: this.props.showStickers ?? true,
+      marquee, stamp, ticket,
+      scenic: [
+        { img: 'uploads/pasted-1796506493362-0.png', pos: '55% 50%', alt: 'Family holding hands on a palm-lined beach', tag: 'Island inspiration', kicker: 'Make room for together', title: 'Salt air.', title2: 'Shared memories.' },
+        { img: 'uploads/pasted-1796506507004-0.png', pos: '50% 72%', alt: 'Family wearing helmets and harnesses at a rainforest adventure center', tag: 'Outdoor discoveries', kicker: 'A little brave goes a long way', title: 'Adventure', title2: 'runs in the family.' }
+      ],
+      guides: [
+        { img: 'uploads/pasted-1796506493362-0.png', pos: '30% 60%', alt: 'Family enjoying time together on the beach', kicker: 'ISLAND ESCAPES', place: 'BAHAMAS · FAMILY TRAVEL', title: 'A little island time.', title2: 'A lot of family memories.', body: 'Explore the Bahamas guide for beach days, family activities, and practical ideas for your next island escape.' },
+        { img: 'uploads/pasted-1796506520725-0.png', pos: '50% 60%', alt: 'Family relaxing on a sailboat surrounded by turquoise water', kicker: 'CULTURE & CONNECTION', place: 'HONOLULU · FAMILY TRAVEL', title: 'Helping Black children', title2: 'see a bigger world.', body: 'A Honolulu story about slowing down together, discovering local culture, and making space for your children’s curiosity.' }
+      ],
+      postcards: [
+        { img: 'uploads/pasted-1796506545432-0.png', pos: '45% 50%', alt: 'Four children dressed as pilots standing beside an airplane', cap: 'Dream a little bigger' },
+        { img: 'uploads/pasted-1796506507004-0.png', pos: '50% 75%', alt: 'Family ready for a rainforest adventure', cap: 'Find your brave' },
+        { img: 'uploads/pasted-1796506520725-0.png', pos: '50% 50%', alt: 'Family enjoying a sailing day', cap: 'Follow the sunshine' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
