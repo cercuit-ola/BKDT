@@ -18,6 +18,51 @@ a{color:#0f6b43;text-decoration:none}a:hover{color:#0a4a2e}
 @keyframes bkdt-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes bkdt-spin{to{transform:rotate(360deg)}}
 @keyframes bkdt-float{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-10px) rotate(-3deg)}}
+.menu-toggle{display:none}
+.menu-toggle span{display:block;width:20px;height:2px;background:#14130f;transition:transform .2s ease,opacity .2s ease}
+.menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:760px){
+  header>div{padding:12px 16px!important;gap:12px!important}
+  header>div>a:first-child{gap:8px!important;min-width:0}
+  header>div>a:first-child>span:first-child{width:36px!important;height:36px!important;flex:0 0 36px}
+  header>div>a:first-child>span:last-child{font-size:clamp(13px,3.8vw,16px)!important;line-height:1.05}
+  .menu-toggle{width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;background:#ffd12e;border:2px solid #14130f;cursor:pointer}
+  header nav{display:none!important;width:100%;order:3;flex-direction:column;gap:0!important;border-top:2px solid #14130f;padding-top:8px;font-size:16px!important}
+  header nav.is-open{display:flex!important}
+  header nav>a{padding:13px 4px;border-bottom:1px solid #dedbd4}
+  header nav>a:last-child{margin-top:12px;padding:14px 16px;border:0;text-align:center;justify-content:center}
+  #top>div>div:first-child{padding:40px 20px 36px!important;gap:32px!important;border-right:0!important}
+  #top h1{font-size:clamp(48px,14vw,76px)!important}
+  #top p{font-size:18px!important}
+  #top>div>div:first-child>div:last-child{flex-direction:column}
+  #top>div>div:first-child>div:last-child>a{width:100%;min-width:0!important;box-sizing:border-box}
+  #top>div>div:nth-child(2){height:min(92vw,420px);min-height:0!important}
+  #top>div>div:nth-child(2)>div:first-child{left:16px!important;right:16px!important}
+  #scenic>div>div:first-child,#guides>div>div:first-child,#postcards>div>div:first-child{padding:48px 20px 28px!important;gap:24px!important}
+  #scenic>div>div:first-child p,#postcards>div>div:first-child p{font-size:17px!important}
+  #guides>div>div:first-child>a{width:100%;min-width:0!important;box-sizing:border-box}
+  #scenic>div>div:nth-child(2)>a,#guides article,#postcards figure{border-right:0!important;margin-right:0!important}
+  #community>div>div:first-child{height:68vw;min-height:300px!important;max-height:460px;border-right:0!important}
+  #community>div>div:first-child>div:last-child{left:24px!important;bottom:24px!important}
+  #community>div>div:last-child{padding:48px 20px!important;gap:22px!important}
+  #community>div>div:last-child a{width:100%;min-width:0!important;box-sizing:border-box}
+  #join>div{padding:64px 20px!important;gap:32px!important}
+  #join>div>a{width:100%;min-width:0!important;box-sizing:border-box}
+  footer>div{padding:48px 20px 0!important}
+  footer>div>div:first-child{gap:32px!important;padding-bottom:40px!important}
+  footer>div>div:first-child>div:first-child{grid-column:1/-1!important}
+  footer>div>div:last-child{align-items:flex-start!important}
+  footer>div>div:last-child>span:last-child{flex-wrap:wrap}
+}
+@media(max-width:380px){
+  #top>div>div:first-child>div:first-child{gap:8px!important}
+  #top>div>div:first-child>div:first-child>span{font-size:11px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
 </style>
 </helmet>
 <div style="background:#fff;min-height:100vh;overflow-x:hidden">
@@ -28,13 +73,16 @@ a{color:#0f6b43;text-decoration:none}a:hover{color:#0a4a2e}
       <span style="width:40px;height:40px;background:#ffd12e;border:2px solid #14130f;display:grid;place-items:center;font-weight:900;font-size:11px;letter-spacing:-0.02em">BKDT</span>
       <span style="font-weight:900;font-size:18px;letter-spacing:-0.02em;text-transform:uppercase;font-stretch:115%">Black Kids Do Travel</span>
     </a>
-    <nav style="display:flex;gap:28px;flex-wrap:wrap;font-weight:600;font-size:15px">
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primary-navigation" style="display:flex;gap:28px;flex-wrap:wrap;font-weight:600;font-size:15px">
       <a href="#scenic" style="color:#14130f" style-hover="color:#0f6b43">Scenic route</a>
       <a href="#guides" style="color:#14130f" style-hover="color:#0f6b43">Travel guides</a>
       <a href="#community" style="color:#14130f" style-hover="color:#0f6b43">Community</a>
       <a href="#postcards" style="color:#14130f" style-hover="color:#0f6b43">Postcards</a>
+      <a href="https://www.facebook.com/groups/blackkidsdotravel" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;background:#0f6b43;color:#fff;padding:12px 18px;font-weight:700;font-size:15px;border:2px solid #0f6b43" style-hover="background:#0a4a2e;color:#fff">Meet the community <span aria-hidden="true">→</span></a>
     </nav>
-    <a href="https://www.facebook.com/groups/blackkidsdotravel" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;background:#0f6b43;color:#fff;padding:12px 18px;font-weight:700;font-size:15px;border:2px solid #0f6b43" style-hover="background:#0a4a2e;color:#fff">Meet the community <span aria-hidden="true">→</span></a>
   </div>
 </header>
 
@@ -211,6 +259,30 @@ a{color:#0f6b43;text-decoration:none}a:hover{color:#0a4a2e}
 </footer>
 </div>
 </x-dc>
+<script>
+function setMenuOpen(isOpen) {
+  const menuToggle = document.querySelector('.menu-toggle');
+  const primaryNavigation = document.querySelector('#primary-navigation');
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+  menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+  primaryNavigation.classList.toggle('is-open', isOpen);
+}
+
+document.addEventListener('click', (event) => {
+  const menuToggle = event.target.closest('.menu-toggle');
+  if (menuToggle) {
+    setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true');
+  } else if (event.target.closest('#primary-navigation a')) {
+    setMenuOpen(false);
+  }
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && document.querySelector('.menu-toggle').getAttribute('aria-expanded') === 'true') {
+    setMenuOpen(false);
+  }
+});
+</script>
 <script type="text/x-dc" data-dc-script data-props="{&quot;showStickers&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Wonderland&quot;},&quot;marqueeSpeed&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:40,&quot;min&quot;:10,&quot;max&quot;:90,&quot;step&quot;:5,&quot;unit&quot;:&quot;s&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Wonderland&quot;}}">
 class Component extends DCLogic {
   renderVals() {
